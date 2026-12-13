@@ -2,9 +2,9 @@
 # Decoherence Thresholds, Universal Collapse, and Two-Stage Information Recovery in Monitored Non-Isometric Black Hole Codes
 
 **Author:** Ahmad Zeyton (`ahmadziton7@icloud.com`)  
-**Preprint (Zenodo DOI):** [Read the Full Paper on Zenodo]([YOUR_ZENODO_LINK])
+**Preprint (Zenodo DOI):** [Read the Full Paper on Zenodo](https://zenodo.org/records/25143249)
 
-![Graphical Abstract](graphical_abstract.png)
+
 
 ## Overview
 Inspired by the geometric compression of pulled-pattern rock candy—generalized via unitary fast scrambling to respect the quantum no-cloning theorem—this repository contains the full numerical simulation suite (exact dense-matrix calculations at $N=7$ qubits and mixed-state Clifford stabilizer circuits up to $N=194$ qubits) investigating a **two-stage hybrid black hole model**.
